@@ -28,3 +28,5 @@
 2. **Five-Minute Talking Point Review (Next 3 days):** Practise stating three details from my capstone out loud until they feel natural: state-level prevalence vs. individual behaviour, unweighted state averages vs. national population-weighted rates, and the 2016 income gap (7.81 percentage points) vs. the 2011 to 2016 multi-year gap (8.47 percentage points).
 3. **Short SQL and Missing-Data Drills (3 times a week for 2 weeks):** Practise writing `SELECT`, `WHERE`, `GROUP BY`, and `LEFT JOIN` queries out loud using my `public_health.db` schema, and practise explaining when to drop, keep, or avoid replacing missing values with averages in under 45 seconds.
 4. **One More 20-Minute Mock Interview (Within 10 days):** Do another timed 20-minute session focused on unfamiliar business case questions (like investigating a sudden drop in sales) and two STAR behavioural stories while actively monitoring my pacing.
+
+**Mock Interview Recording:** [https://drive.google.com/file/d/1PzDoKmnuh_Venx8RoAgWHOovVwWBo7XJ/view?usp=drive_link]
