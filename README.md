@@ -4,7 +4,7 @@ Welcome to my Power Learn Project (PLP) Data Analytics career portfolio. This re
 
 ## Profile & Links
 - **GitHub Profile:** https://github.com/MsMasingita
-- **LinkedIn Capstone Post:** [[https://github.com/MsMasingita/plp-capstone-c-louisa-mkhabela](https://github.com/MsMasingita/plp-capstone-c-louisa-mkhabela?utm_source=chatgpt.com)]
+- **LinkedIn Capstone Post:** [[https://lnkd.in/p/dDSdNaUS)]
 - **Mock Interview Recording:** https://drive.google.com/file/d/1PzDoKmnuh_Venx8RoAgWHOovVwWBo7XJ/view?usp=drive_link
 
 ## Pinned Repositories
